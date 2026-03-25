@@ -6,6 +6,7 @@ import ArticleCard from '@/components/ArticleCard';
 import AdInContent from '@/components/AdInContent';
 import Sidebar from '@/components/Sidebar';
 import AdSidebar from '@/components/AdSidebar';
+import AdMobileAnchor from '@/components/AdMobileAnchor';
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -253,6 +254,7 @@ export default function Home() {
       </div>
 
       <Footer />
+      <AdMobileAnchor />
     </div>
   );
 }

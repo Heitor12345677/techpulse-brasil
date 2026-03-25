@@ -1,15 +1,141 @@
-<!doctype html>
-<html lang="en">
-
+<!DOCTYPE html>
+<html lang="pt-BR" prefix="og: https://ogp.me/ns#">
   <head>
+    <!-- ═══════════════════════════════════════
+         SEO PRIMÁRIO
+    ═══════════════════════════════════════ -->
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>TechPulse Brasil — Tecnologia, IA & Gadgets</title>    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>TechPulse Brasil — Tecnologia, IA, Celulares e Gadgets | Notícias 2026</title>
+    <meta name="description" content="TechPulse Brasil: notícias diárias de tecnologia, inteligência artificial, celulares, reviews e as melhores ofertas em gadgets. Fique por dentro do mundo tech." />
+    <meta name="keywords" content="tecnologia brasil, inteligência artificial, celulares baratos, review smartphone, melhor notebook 2026, chatgpt português, gadgets ofertas, android dicas" />
+    <meta name="author" content="TechPulse Brasil" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <link rel="canonical" href="https://www.techpulsebrasil.com.br/" />
+
+    <!-- ═══════════════════════════════════════
+         OPEN GRAPH
+    ═══════════════════════════════════════ -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TechPulse Brasil" />
+    <meta property="og:title" content="TechPulse Brasil — Tecnologia, IA & Gadgets" />
+    <meta property="og:description" content="Notícias diárias de tecnologia, IA, celulares, reviews e as melhores ofertas em gadgets para o público brasileiro." />
+    <meta property="og:url" content="https://www.techpulsebrasil.com.br/" />
+    <meta property="og:image" content="https://www.techpulsebrasil.com.br/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <!-- ═══════════════════════════════════════
+         TWITTER CARD
+    ═══════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@techpulsebr" />
+    <meta name="twitter:title" content="TechPulse Brasil — Tecnologia, IA & Gadgets" />
+    <meta name="twitter:description" content="Notícias de tecnologia, IA, celulares, reviews e as melhores ofertas em gadgets." />
+    <meta name="twitter:image" content="https://www.techpulsebrasil.com.br/og-image.jpg" />
+
+    <!-- ═══════════════════════════════════════
+         PERFORMANCE & PRECONNECT
+    ═══════════════════════════════════════ -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+
+    <!-- ═══════════════════════════════════════
+         FAVICON + PWA
+    ═══════════════════════════════════════ -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#0a0a0f" />
+
+    <!-- ═══════════════════════════════════════
+         GOOGLE ADSENSE
+    ═══════════════════════════════════════ -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+    <!-- ═══════════════════════════════════════
+         GOOGLE ANALYTICS 4
+    ═══════════════════════════════════════ -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- ═══════════════════════════════════════
+         SCHEMA: WEBSITE + SITELINKS SEARCH
+    ═══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "TechPulse Brasil",
+      "url": "https://www.techpulsebrasil.com.br/",
+      "description": "Portal de tecnologia com notícias, reviews, comparativos e ofertas.",
+      "inLanguage": "pt-BR",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.techpulsebrasil.com.br/busca?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- ═══════════════════════════════════════
+         SCHEMA: ORGANIZAÇÃO
+    ═══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "TechPulse Brasil",
+      "url": "https://www.techpulsebrasil.com.br/",
+      "logo": "https://www.techpulsebrasil.com.br/logo.png",
+      "sameAs": [
+        "https://www.facebook.com/techpulsebr",
+        "https://www.instagram.com/techpulsebr",
+        "https://www.youtube.com/@techpulsebr",
+        "https://twitter.com/techpulsebr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial",
+        "email": "contato@techpulsebrasil.com.br",
+        "availableLanguage": "Portuguese"
+      }
+    }
+    </script>
+
+    <!-- ═══════════════════════════════════════
+         SCHEMA: BREADCRUMB
+    ═══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.techpulsebrasil.com.br/"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
 
   <body>
