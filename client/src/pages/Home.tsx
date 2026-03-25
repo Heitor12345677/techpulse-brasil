@@ -1,8 +1,11 @@
 import Navbar from '@/components/Navbar';
 import BreakingNews from '@/components/BreakingNews';
+import AdBannerTop from '@/components/AdBannerTop';
 import HeroSection from '@/components/HeroSection';
 import ArticleCard from '@/components/ArticleCard';
+import AdInContent from '@/components/AdInContent';
 import Sidebar from '@/components/Sidebar';
+import AdSidebar from '@/components/AdSidebar';
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -123,6 +126,7 @@ export default function Home() {
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
       <BreakingNews />
+      <AdBannerTop />
 
       {/* Main Content */}
       <div className="max-w-7xl mx-auto px-5 py-8">
@@ -131,6 +135,9 @@ export default function Home() {
         {/* Content + Sidebar Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-12">
           <main className="lg:col-span-2 space-y-12">
+            {/* Ad: After Hero */}
+            <AdInContent />
+
             {/* Trending Section */}
             <section>
               <div className="flex items-center gap-3 mb-6">
@@ -143,6 +150,9 @@ export default function Home() {
                 ))}
               </div>
             </section>
+
+            {/* Ad: After Trending */}
+            <AdInContent />
 
             {/* AI Section */}
             <section>
@@ -173,6 +183,9 @@ export default function Home() {
                 ))}
               </div>
             </section>
+
+            {/* Ad: After AI */}
+            <AdInContent />
 
             {/* Offers Section */}
             <section>
@@ -227,8 +240,14 @@ export default function Home() {
           </main>
 
           {/* Sidebar */}
-          <aside className="lg:col-span-1">
+          <aside className="lg:col-span-1 space-y-6">
+            {/* Ad: Sidebar Top */}
+            <AdSidebar format="rectangle" slot="1111111111" />
+            
             <Sidebar />
+            
+            {/* Ad: Sidebar Bottom */}
+            <AdSidebar format="half-page" slot="2222222222" />
           </aside>
         </div>
       </div>
